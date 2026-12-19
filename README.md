@@ -1,16 +1,18 @@
-## Hi there 👋
+<h2 align="center">Hi, I’m Youning Zheng 👋</h2>
 
-<!--
-**youning62/youning62** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Java &amp; Python developer based in Boston<br><br>
+  <a href="https://github.com/youning62/Giving-Ear">GivingEar</a> &nbsp; · &nbsp;
+  <a href="https://github.com/youning62/AI-Resume-Analyzer">AI Resume Analyzer</a> &nbsp; · &nbsp;
+  <a href="https://github.com/youning62?tab=repositories">All repositories ↗</a>
+</p>
 
-Here are some ideas to get you started:
+### Two questions behind my projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎙️ **Who said what?** &nbsp; `Python`
+
+GivingEar recognizes speakers by voice and transcribes conversations in English and Chinese, all on your Mac.
+
+📄 **How well does my résumé fit this job?** &nbsp; `Java`
+
+AI Resume Analyzer compares a PDF résumé with a job description, flags missing skills, and suggests interview questions.
